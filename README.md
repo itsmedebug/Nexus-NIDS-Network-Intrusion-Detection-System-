@@ -1,3 +1,12 @@
+<img width="1356" height="599" alt="Screenshot 2026-12-02 110618" src="https://github.com/user-attachments/assets/b7667767-4890-4f81-8a3a-278ee96fee65" />
+<img width="1358" height="597" alt="Screenshot 2026-12-02 110730" src="https://github.com/user-attachments/assets/1ea74775-11ee-4e5f-baed-246361d77954" />
+<img width="1365" height="600" alt="Screenshot 2026-12-02 110847" src="https://github.com/user-attachments/assets/c42732f9-2486-4da1-a29f-915b348f5a79" />
+<img width="1363" height="596" alt="Screenshot 2026-12-02 111029" src="https://github.com/user-attachments/assets/e65b8882-03e0-41da-a2ea-3aa426829847" />
+<img width="1365" height="601" alt="Screenshot 2026-12-02 111112" src="https://github.com/user-attachments/assets/2f30470b-41f3-4918-9d71-aac24f2ef16e" />
+<img width="1365" height="594" alt="Screenshot 2026-12-02 111150" src="https://github.com/user-attachments/assets/23a2e34e-0bab-4aa1-9763-96be80a383f1" />
+<img width="1365" height="603" alt="Screenshot 2026-12-02 111312" src="https://github.com/user-attachments/assets/1c8ee42a-7c95-4d25-92b6-0e96534d4a56" />
+<img width="1365" height="601" alt="Screenshot 2026-12-02 111411" src="https://github.com/user-attachments/assets/19bb06a0-df8a-4ffa-a3a9-699ef0a3dfb0" />
+<img width="1364" height="602" alt="Screenshot 2026-12-02 111558" src="https://github.com/user-attachments/assets/c5b0c02d-6fdf-4451-9c98-a47c842518d3" />
 # NEXUS NIDS - AI-Powered Network Intrusion Detection System
 
 NEXUS NIDS is a production-ready, feature-rich frontend for a cybersecurity Security Operations Center (SOC) application. It provides real-time visibility into network traffic, threat detection using simulated AI models, and comprehensive analysis tools.
