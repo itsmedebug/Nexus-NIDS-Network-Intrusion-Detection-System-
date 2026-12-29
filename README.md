@@ -72,6 +72,3 @@ NEXUS NIDS is a production-ready, feature-rich frontend for a cybersecurity Secu
 
 This project is built for academic and demonstration purposes. All simulated data is purely illustrative.
 
----
-Co-Authored-By: Claude Code <noreply@anthropic.com>
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
