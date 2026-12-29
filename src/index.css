@@ -1,0 +1,427 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* =========================================================================
+     DESIGN TOKENS — NEXUS NIDS · GRAPHITE EDITION
+     Enterprise Security Operations Workstation
+     ========================================================================= */
+
+  :root {
+    /* Surfaces — Graphite Edition */
+    --surface-base: 17 21 26;       /* #11151A */
+    --surface-panel: 23 29 36;      /* #171D24 */
+    --surface-elevated: 28 35 43;   /* #1C232B */
+    --surface-hover: 37 46 56;      /* #252E38 */
+    --surface-border: 48 58 69;     /* #303A45 */
+    --surface-border-hover: 70 84 102;
+    --surface-divider: 34 44 56;
+
+    /* Primary — Slate Blue */
+    --color-primary: 115 146 174;   /* #7392AE */
+    --color-primary-hover: 130 160 190;
+    --color-primary-subtle: 115 146 174 / 0.10;
+    --color-primary-strong: 95 122 146;
+
+    /* Semantic status — refined */
+    --color-critical: 196 106 106;  /* #C46A6A */
+    --color-critical-subtle: 196 106 106 / 0.10;
+    --color-warning: 201 155 89;    /* #C99B59 */
+    --color-warning-subtle: 201 155 89 / 0.10;
+    --color-ok: 117 168 138;        /* #75A88A */
+    --color-ok-subtle: 117 168 138 / 0.10;
+    --color-info: 115 146 174;      /* #7392AE */
+    --color-info-subtle: 115 146 174 / 0.10;
+
+    /* Typography — high readability */
+    --text-primary: 232 237 242;    /* #E8EDF2 */
+    --text-secondary: 155 167 180;  /* #9BA7B4 */
+    --text-tertiary: 115 126 138;
+    --text-inverse: 17 21 26;
+
+    /* Legacy Alias (updated) */
+    --nexus-bg: 17 21 26;
+    --nexus-sidebar: 23 29 36;
+    --nexus-card: 28 35 43;
+    --nexus-elevated: 37 46 56;
+    --nexus-border: 48 58 69;
+    --nexus-border-hover: 70 84 102;
+    --nexus-primary: 115 146 174;
+    --nexus-cyan: 115 146 174;
+    --nexus-purple: 135 120 170;
+    --nexus-critical: 196 106 106;
+    --nexus-high: 201 155 89;
+    --nexus-medium: 170 130 40;
+    --nexus-low: 117 168 138;
+    --nexus-textPrimary: 232 237 242;
+    --nexus-textSecondary: 155 167 180;
+    --nexus-textMuted: 115 126 138;
+
+    --background: #11151A;
+    --foreground: #E8EDF2;
+    --sidebar: #171D24;
+    --card: #1C232B;
+    --elevated: #252E38;
+    --border: #303A45;
+    --border-hover: #465466;
+    --primary: #7392AE;
+    --cyan: #7392AE;
+    --purple: #8778AA;
+    --critical: #C46A6A;
+    --high: #C99B59;
+    --medium: #AA8228;
+    --low: #75A88A;
+    --text-primary: #E8EDF2;
+    --text-secondary: #9BA7B4;
+    --text-muted: #737E8A;
+  }
+
+  .light {
+    /* Surfaces — clean light */
+    --surface-base: 245 247 249;    /* #F5F7F9 */
+    --surface-panel: 255 255 255;   /* #FFFFFF */
+    --surface-elevated: 240 242 245;/* #F0F2F5 */
+    --surface-hover: 230 233 236;   /* #E6E9EC */
+    --surface-border: 220 227 233;  /* #DCE3E9 */
+    --surface-border-hover: 180 190 200;
+    --surface-divider: 230 233 236;
+
+    /* Primary — Slate Blue (Light Mode) */
+    --color-primary: 72 108 138;    /* #486C8A */
+    --color-primary-hover: 55 85 110;
+    --color-primary-subtle: 72 108 138 / 0.08;
+    --color-primary-strong: 40 65 85;
+
+    /* Semantic status — refined */
+    --color-critical: 130 55 52;    /* #823734 */
+    --color-critical-subtle: 130 55 52 / 0.08;
+    --color-warning: 140 95 30;     /* #8C5F1E */
+    --color-warning-subtle: 140 95 30 / 0.08;
+    --color-ok: 65 110 75;         /* #416E4B */
+    --color-ok-subtle: 65 110 75 / 0.08;
+    --color-info: 72 108 138;      /* #486C8A */
+    --color-info-subtle: 72 108 138 / 0.08;
+
+    /* Typography */
+    --text-primary: 32 42 53;       /* #202A35 */
+    --text-secondary: 101 115 132;  /* #657384 */
+    --text-tertiary: 150 160 170;
+    --text-inverse: 255 255 255;
+
+    /* Legacy Alias (updated) */
+    --nexus-bg: 245 247 249;
+    --nexus-sidebar: 255 255 255;
+    --nexus-card: 255 255 255;
+    --nexus-elevated: 240 242 245;
+    --nexus-border: 220 227 233;
+    --nexus-border-hover: 180 190 200;
+    --nexus-primary: 72 108 138;
+    --nexus-cyan: 72 108 138;
+    --nexus-purple: 110 95 140;
+    --nexus-critical: 130 55 52;
+    --nexus-high: 140 95 30;
+    --nexus-medium: 150 100 35;
+    --nexus-low: 65 110 75;
+    --nexus-textPrimary: 32 42 53;
+    --nexus-textSecondary: 101 115 132;
+    --nexus-textMuted: 150 160 170;
+
+    --background: #F5F7F9;
+    --foreground: #202A35;
+    --sidebar: #FFFFFF;
+    --card: #FFFFFF;
+    --elevated: #F0F2F5;
+    --border: #DCE3E9;
+    --border-hover: #B4BEC8;
+    --primary: #486C8A;
+    --cyan: #486C8A;
+    --purple: #6E5F8C;
+    --critical: #823734;
+    --high: #8C5F1E;
+    --medium: #966423;
+    --low: #416E4B;
+    --text-primary: #202A35;
+    --text-secondary: #657384;
+    --text-muted: #96A0AA;
+  }
+
+  * {
+    @apply border-nexus-border;
+  }
+
+  body {
+    @apply bg-nexus-bg text-nexus-textPrimary antialiased selection:bg-nexus-primary/30 selection:text-nexus-textPrimary;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-nexus-textPrimary font-semibold tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  h1 { @apply text-xl; }
+  h2 { @apply text-lg; }
+  h3 { @apply text-base; }
+  h4 { @apply text-sm; }
+
+  /* Focus visibility for keyboard navigation — clear ring, precise offset */
+  :focus-visible {
+    @apply outline-none ring-1 ring-nexus-primary ring-offset-1 ring-offset-nexus-bg;
+  }
+
+  /* Respect prefers-reduced-motion: disable animations */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* =========================================================================
+     BUTTONS — Graphite Edition
+     150–180ms hover transitions, scale 0.985 pressed state, precise focus
+     ========================================================================= */
+  .btn-base {
+    @apply inline-flex items-center justify-center gap-2 rounded-md font-medium transition-all duration-150 focus:outline-none disabled:opacity-50 disabled:pointer-events-none disabled:hover:bg-transparent disabled:hover:text-nexus-textMuted;
+  }
+
+  .btn-base:focus-visible {
+    @apply ring-1 ring-nexus-primary ring-offset-1 ring-offset-nexus-bg;
+  }
+
+  .btn-primary {
+    @apply btn-base bg-nexus-primary text-white hover:bg-nexus-primary/90 active:scale-[0.985];
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+
+  .btn-secondary {
+    @apply btn-base bg-nexus-elevated text-nexus-textPrimary border border-nexus-border hover:bg-nexus-border hover:border-nexus-border-hover active:scale-[0.985];
+  }
+
+  .btn-ghost {
+    @apply btn-base bg-transparent text-nexus-textSecondary hover:bg-nexus-elevated hover:text-nexus-textPrimary active:scale-[0.985];
+  }
+
+  .btn-outline {
+    @apply btn-base border border-nexus-border bg-transparent text-nexus-textPrimary hover:bg-nexus-elevated hover:border-nexus-border-hover active:scale-[0.985];
+  }
+
+  .btn-danger {
+    @apply btn-base bg-nexus-critical text-white hover:bg-nexus-critical/90 active:scale-[0.985];
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .btn-md { @apply px-4 py-2 text-sm; }
+  .btn-lg { @apply px-6 py-3 text-base; }
+
+  /* =========================================================================
+     CARDS — crisp 1px boundaries, minimal rounding, no decorative shadows
+     ========================================================================= */
+  .card-base {
+    @apply rounded-md border border-nexus-border bg-nexus-card;
+  }
+
+  .card {
+    @apply card-base;
+  }
+
+  .card-elevated {
+    @apply card-base bg-nexus-elevated;
+  }
+
+  .card-header {
+    @apply px-4 py-3 border-b border-nexus-border;
+  }
+
+  .card-title {
+    @apply text-sm font-semibold text-nexus-textPrimary tracking-tight;
+  }
+
+  .card-description {
+    @apply text-xs text-nexus-textSecondary mt-0.5;
+  }
+
+  .card-content {
+    @apply px-4 py-3;
+  }
+
+  .card-footer {
+    @apply px-4 py-3 border-t border-nexus-border flex items-center gap-2;
+  }
+
+  /* =========================================================================
+     FORMS — strong labels, consistent sizing
+     ========================================================================= */
+  .input {
+    @apply w-full rounded-md bg-nexus-elevated border border-nexus-border px-3 py-2 text-sm text-nexus-textPrimary placeholder:text-nexus-textMuted focus:outline-none focus-visible:ring-1 focus-visible:ring-nexus-primary transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .label {
+    @apply block text-xs font-medium text-nexus-textSecondary mb-1.5 tracking-tight;
+  }
+
+  .form-field {
+    @apply space-y-1;
+  }
+
+  .form-hint {
+    @apply text-xs text-nexus-textMuted mt-1;
+  }
+
+  .form-error {
+    @apply text-xs text-nexus-critical mt-1;
+  }
+
+  /* =========================================================================
+     BADGES — restrained, semantic, no decorative glow
+     ========================================================================= */
+  .badge-base {
+    @apply inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-medium border;
+  }
+
+  .badge-default {
+    @apply badge-base bg-nexus-elevated text-nexus-textSecondary border-nexus-border;
+  }
+
+  .badge-critical {
+    @apply badge-base bg-nexus-critical/10 text-nexus-critical border-nexus-critical/20;
+  }
+
+  .badge-warning {
+    @apply badge-base bg-nexus-high/10 text-nexus-high border-nexus-high/20;
+  }
+
+  .badge-ok {
+    @apply badge-base bg-nexus-low/10 text-nexus-low border-nexus-low/20;
+  }
+
+  .badge-info {
+    @apply badge-base bg-nexus-cyan/10 text-nexus-cyan border-nexus-cyan/20;
+  }
+
+  .badge-severity-critical { @apply badge-critical; }
+  .badge-severity-high { @apply badge-warning; }
+  .badge-severity-medium { @apply badge-base bg-nexus-medium/10 text-nexus-medium border-nexus-medium/20; }
+  .badge-severity-low { @apply badge-ok; }
+
+  .badge-status-new { @apply badge-critical; }
+  .badge-status-investigating { @apply badge-base bg-nexus-high/10 text-nexus-high border-nexus-high/20; }
+  .badge-status-resolved { @apply badge-base bg-nexus-low/10 text-nexus-low border-nexus-low/20; }
+  .badge-status-dismissed { @apply badge-default; }
+  .badge-status-active { @apply badge-ok; }
+  .badge-status-pending { @apply badge-base bg-nexus-medium/10 text-nexus-medium border-nexus-medium/20; }
+
+  /* =========================================================================
+     NAVIGATION — clean, restrained selected state
+     ========================================================================= */
+  .sidebar-link {
+    @apply flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium text-nexus-textSecondary transition-colors duration-150 min-w-0;
+  }
+
+  .sidebar-link:hover {
+    @apply bg-nexus-elevated text-nexus-textPrimary;
+  }
+
+  .sidebar-link-active {
+    @apply bg-nexus-primary/10 text-nexus-primary border border-nexus-primary/20;
+  }
+
+  .sidebar-link-collapsed {
+    @apply flex items-center justify-center rounded-md p-2 text-nexus-textSecondary transition-colors duration-150;
+  }
+
+  .sidebar-link-collapsed:hover {
+    @apply bg-nexus-elevated text-nexus-textPrimary;
+  }
+
+  /* =========================================================================
+     TABLES — professional data density, readable rows
+     ========================================================================= */
+  .table-container {
+    @apply rounded-md border border-nexus-border overflow-hidden;
+  }
+
+  .table {
+    @apply w-full text-sm text-left border-collapse;
+  }
+
+  .table th {
+    @apply px-4 py-2.5 text-[10px] font-semibold text-nexus-textMuted uppercase tracking-wider bg-nexus-elevated/50 border-b border-nexus-border;
+  }
+
+  .table td {
+    @apply px-4 py-3 border-b border-nexus-border text-nexus-textSecondary;
+  }
+
+  .table tbody tr {
+    @apply transition-colors duration-100 hover:bg-nexus-elevated/50;
+  }
+
+  /* =========================================================================
+     LAYOUT — cleaner typography, tighter spacing
+     ========================================================================= */
+  .metric-card {
+    @apply card p-4 transition-colors duration-150 hover:border-nexus-border-hover;
+  }
+
+  .page-header {
+    @apply flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-6;
+  }
+
+  .page-title {
+    @apply text-lg font-bold text-nexus-textPrimary tracking-tight;
+  }
+
+  .page-subtitle {
+    @apply text-xs text-nexus-textSecondary mt-0.5;
+  }
+
+  .demo-badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[10px] font-medium bg-nexus-primary/10 text-nexus-primary border border-nexus-primary/20;
+  }
+
+  /* Typography utilities */
+  .text-label { @apply text-[10px] font-medium text-nexus-textSecondary uppercase tracking-tighter; }
+  .text-caption { @apply text-[10px] text-nexus-textMuted; }
+  .text-body { @apply text-sm text-nexus-textSecondary; }
+  .text-data { @apply text-sm font-mono text-nexus-textPrimary tabular-nums; }
+}
+
+@layer utilities {
+  .animate-in { animation: fadeIn 0.2s ease-out; }
+  .text-balance { text-wrap: balance; }
+  .glass { @apply bg-white/5 backdrop-blur-sm border border-white/10; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}
+
+::selection {
+  @apply bg-nexus-primary/30 text-nexus-textPrimary;
+}
+
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-nexus-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-nexus-border-hover rounded-md;
+}

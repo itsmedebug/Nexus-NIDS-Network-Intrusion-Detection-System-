@@ -1,0 +1,72 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# NEXUS NIDS - Security
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secrets*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Private data
+*.pcap
+*.pcapng
+*.har
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+captures/
+
+# Sensitive SQL and generated folders
+backend/reset_pass.sql
+backend/C*UserspdfseDesktopcollege/
+backend/projectnexus-nidsbackenddatauploads/
+backend/projectnexus-nidsbackendmodels/
+
+# Local agent runtime
+.github/modernize/.runtime/
+
+# Local audit outputs
+audit-results.json
+verify-results.json
+NEXUS_NIDS_*REPORT.md
+/*.png
+/backend/*.png
+backend/NEXUS_NIDS_VERIFICATION_RESULTS.md
